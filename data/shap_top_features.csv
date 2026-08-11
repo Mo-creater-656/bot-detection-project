@@ -1,0 +1,11 @@
+feature,mean_abs_shap_value
+account_age_days,0.18842238750293105
+posts_per_day,0.09856962965763863
+scam_keyword_count,0.08669746590900489
+stopword_ratio,0.04231342986803717
+sentiment_polarity,0.032454413153435405
+following_count,0.031518044399251835
+followers_count,0.027474159320004007
+has_location,0.0189066034957276
+duplicate_phrase_ratio,0.01633596189834886
+lexical_diversity,0.01223928281351845
